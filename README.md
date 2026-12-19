@@ -35,7 +35,7 @@ Fjern gamle Vev-records. **Ikke rør MX/SPF/DKIM** hvis e-posten ligger på dome
 ## Ting å ta stilling til
 
 - **Sosiale ikoner** i footeren (X, Facebook, Instagram, YouTube) lenker til `#`, akkurat som på den gamle siden. Bytt `href="#"` i `<div class="social">` i hver HTML-fil, eller fjern ikonene.
-- **Gamle URL-er:** Alle partnere har redirect-mapper oppkalt etter seg (`/audun-marken/`, `/ronny-dragnes/` osv.) til `/partners/<navn>/`. De gamle Vev-adressene (`/caser/`, `/caser-copy4/`, `/ronny-dragnes-copy7/`, `/jerry-kelleher-copy/` osv.) er beholdt som redirects, slik at gamle lenker virker. Merk at de gamle navnene ikke stemmer med partneren de peker til (f.eks. `/ronny-dragnes-copy7/` → Ragnvald T. Blindheim); bruk de nye mappene i alt nytt.
+- **Redirect-mapper:** `/caser/` sender til `/cases/`, og hver partner har en kort adresse (`/audun-marken/`, `/ronny-dragnes/` osv.) som sender til `/partners/<navn>/`. De gamle Vev-adressene med misvisende navn (`/caser-copy4/`, `/ronny-dragnes-copy7/`, `/jerry-kelleher-copy/` osv.) er fjernet; lenker til dem gir 404.
 - **Contact-siden** har fått en liste med partnernes e-post og telefon. Det er ny funksjon; den gamle siden viste bare adresse og telefon.
 - **Case 5 og 6** fikk ingen bakgrunnsbilder funnet i originalen, så de har en mørk gradient (ukontrollert, bytt ved behov). Bytt bakgrunnen i `cases/index.html` ved behov.
 
