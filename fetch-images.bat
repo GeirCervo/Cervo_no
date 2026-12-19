@@ -19,6 +19,8 @@ call :get "%A%/%H%/%ACC1%/OEdkPaxYMXU" images\hero-laptop.jpg
 call :get "%A%/%H%/%ACC1%/axAqqcTYoE.jpg" images\case-1.jpg
 call :get "%A%/%H%/%ACC1%/2wPX03Y9lj.jpg" images\case-2.jpg
 call :get "%A%/%H%/%ACC1%/mVcTLcRAknM" images\case-4.jpg
+call :get "https://a.vev.design/r/-subrrYxv8A_2100.jpg" images\case-5.jpg
+call :get "https://a.vev.design/r/0VGG7cqTwCo_2100.jpg" images\case-6.jpg
 
 
 call :get "%A%/%P%/%ACC1%/WLVtw3Lr6Y.png" images\partners\ragnvald-t-blindheim.png

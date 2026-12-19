@@ -77,7 +77,7 @@ a { color: inherit; }
   position: relative; min-height: 100vh; min-height: 100svh; display: flex; align-items: flex-end;
   background: linear-gradient(rgba(0, 0, 0, .1) 25%, rgba(0, 0, 0, .86) 100%), var(--bg) center / cover no-repeat #111;
 }
-.slide-inner { width: 100%; max-width: 1100px; padding: 0 clamp(8px, 1.5vw, 24px) 9vh; }
+.slide-inner { width: 100%; max-width: 1056px; margin: 0 auto; padding: 0 16px 9vh; }
 .slide .kicker { margin: 0 0 1.2rem; font-size: 1.05rem; max-width: 760px; }
 .slide blockquote, .slide h2 { margin: 0 0 1.6rem; max-width: 760px; font: italic 400 clamp(1.9rem, 4.6vw, 3.1rem)/1.25 var(--head); }
 .slide h2 { font-size: clamp(1.6rem, 3.6vw, 2.5rem); }
@@ -103,6 +103,10 @@ a { color: inherit; }
 .profile .text p { font-weight: 300; max-width: 640px; }
 .profile .links { margin-top: 2rem; }
 @media (max-width: 720px) { .profile-grid { grid-template-columns: 1fr; } .profile .photo { max-width: 340px; } }
+
+/* ---------- Contact: kart ---------- */
+.map-wrap { background: #fff; }
+.map-wrap iframe { display: block; width: 100%; max-width: 1024px; height: calc(100svh - var(--header-h)); min-height: 560px; margin: 0 auto; border: 0; }
 
 /* ---------- Footer ---------- */
 .site-footer { background: #000; padding: 4.2rem 16px 5rem; }

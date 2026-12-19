@@ -19,6 +19,8 @@ get "$A/$H/$ACC1/OEdkPaxYMXU"     images/hero-laptop.jpg
 get "$A/$H/$ACC1/axAqqcTYoE.jpg"  images/case-1.jpg
 get "$A/$H/$ACC1/2wPX03Y9lj.jpg"  images/case-2.jpg
 get "$A/$H/$ACC1/mVcTLcRAknM"     images/case-4.jpg
+get "https://a.vev.design/r/-subrrYxv8A_2100.jpg" images/case-5.jpg
+get "https://a.vev.design/r/0VGG7cqTwCo_2100.jpg" images/case-6.jpg
 get "$A/$P/$ACC1/WLVtw3Lr6Y.png"  images/partners/ragnvald-t-blindheim.png
 get "$A/$P/$ACC1/7zyhKJqS61.png"  images/partners/kristian-lunde.png
 get "$A/$P/$ACC1/WPQB68xsIO.png"  images/partners/havard-larsen.png
