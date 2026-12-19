@@ -26,13 +26,13 @@ a { color: inherit; }
 /* ---------- Header: fast meny, blir lett blurret og får skygge ved scroll ---------- */
 .site-header {
   position: fixed; inset: 0 0 auto 0; height: var(--header-h); z-index: 50;
-  display: flex; align-items: center; justify-content: space-between; padding: 0 clamp(8px, 1.5vw, 24px);
+  display: flex; align-items: center; justify-content: space-between; padding: 0 max(16px, calc((100% - 1024px) / 2));
   background: #fff; color: #111;
   transition: background-color .3s var(--ease), box-shadow .3s var(--ease), backdrop-filter .3s var(--ease);
 }
 .site-header.scrolled { background: rgba(255, 255, 255, .88); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); box-shadow: 0 1px 14px rgba(0, 0, 0, .18); }
-.logo img { height: 40px; width: auto; }
-.site-header nav { display: flex; gap: clamp(1rem, 3vw, 2.6rem); font-family: var(--nav); font-size: 15px; }
+.logo img { height: 66px; width: auto; }
+.site-header nav { display: flex; gap: clamp(1rem, 3vw, 2.6rem); font-family: var(--nav); font-size: 14px; }
 .site-header nav a { text-decoration: none; padding: 6px 0; background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size .25s var(--ease); }
 .site-header nav a:hover, .site-header nav a[aria-current] { background-size: 100% 1px; }
 
@@ -42,10 +42,10 @@ a { color: inherit; }
   display: flex; align-items: flex-end;
   background: linear-gradient(rgba(0, 0, 0, .25) 0%, #000 100%), var(--bg) center / cover no-repeat #1b1f1d;
 }
-.hero-inner { width: 100%; max-width: 1100px; padding: 0 clamp(8px, 1.5vw, 24px) 64px; position: relative; }
+.hero-inner { width: 100%; max-width: 1056px; margin: 0 auto; padding: 0 16px 64px; position: relative; }
 .hero-home .hero-inner { padding-bottom: 40px; }
-.hero h1 { font: italic 400 clamp(2.6rem, 6.4vw, 4.6rem)/1.15 var(--head); margin: 0 0 1.4rem; }
-.hero p { max-width: 490px; margin: 0 0 1rem; font-size: 1.12rem; line-height: 1.55; }
+.hero h1 { font: italic 400 clamp(2.4rem, 8vw, 60px)/1.4 var(--head); margin: 0 0 1.4rem; }
+.hero p { max-width: 494px; margin: 0 0 1rem; font-size: 19px; line-height: 1.4; }
 .hero-page { background: linear-gradient(rgba(0, 0, 0, 0) 40%, #000 100%), var(--bg) center / cover no-repeat #222; }
 .hero-short { min-height: 52vh; }
 .center { max-width: none; text-align: center; }
@@ -58,7 +58,7 @@ a { color: inherit; }
 @keyframes bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(9px); } }
 
 /* ---------- Seksjoner ---------- */
-.band { max-width: 1200px; margin: 0 auto; padding: 5rem clamp(8px, 1.5vw, 24px); }
+.band { max-width: 1056px; margin: 0 auto; padding: 5rem clamp(8px, 1.5vw, 24px); }
 .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 3rem; }
 .services h3 { font: 600 1.35rem/1.2 var(--body); margin: 0 0 1.4rem; }
 .services p { margin: 0; font-weight: 300; }
@@ -105,9 +105,9 @@ a { color: inherit; }
 @media (max-width: 720px) { .profile-grid { grid-template-columns: 1fr; } .profile .photo { max-width: 340px; } }
 
 /* ---------- Footer ---------- */
-.site-footer { background: #000; padding: 4.2rem clamp(8px, 1.5vw, 24px) 5rem; }
-.footer-grid { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 2.4rem; }
-.site-footer h4 { margin: 0 0 1.2rem; font: 400 1.25rem/1 var(--nav); text-transform: uppercase; letter-spacing: .02em; padding-bottom: .9rem; position: relative; }
+.site-footer { background: #000; padding: 4.2rem 16px 5rem; }
+.footer-grid { max-width: 1056px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 2.4rem; }
+.site-footer h4 { margin: 0 0 1.2rem; font: 300 22px/1.4 var(--body); text-transform: uppercase; padding-bottom: .9rem; position: relative; }
 .site-footer h4::after { content: ""; position: absolute; left: 0; bottom: 0; width: 58px; height: 1px; background: #8a8a8a; }
 .site-footer p { margin: 0; font-weight: 400; }
 .gold { color: var(--gold); text-decoration: none; }
