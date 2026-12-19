@@ -15,14 +15,11 @@ set FAIL=0
 call :get "%A%/f=png,w=320/%ACC1%/kQmJ_9ylO9.png" images\logo.png
 call :get "%A%/f=jpeg,q=82,w=1200,h=628,fit=crop/%ACC1%/XOJrYcOxO4.jpg" images\og.jpg
 call :get "%A%/%H%/%ACC1%/XOJrYcOxO4.jpg" images\hero-forest.jpg
-call :get "%A%/%H%/%ACC1%/Lqm2ELQzqv.jpg" images\hero-about.jpg
+call :get "%A%/%H%/%ACC1%/OEdkPaxYMXU" images\hero-laptop.jpg
+call :get "%A%/%H%/%ACC1%/axAqqcTYoE.jpg" images\case-1.jpg
+call :get "%A%/%H%/%ACC1%/2wPX03Y9lj.jpg" images\case-2.jpg
+call :get "%A%/%H%/%ACC1%/mVcTLcRAknM" images\case-4.jpg
 
-call :get "%A%/%H%/%ACC1%/OEdkPaxYMXU" images\case-1.jpg
-call :get "%A%/%H%/%ACC1%/axAqqcTYoE.jpg" images\case-2.jpg
-call :get "%A%/%H%/%ACC1%/2wPX03Y9lj.jpg" images\case-3.jpg
-call :get "%A%/%H%/%ACC1%/OEdkPaxYMXU" images\case-4.jpg
-call :get "%A%/%H%/%ACC1%/mVcTLcRAknM" images\case-5.jpg
-call :get "%A%/%H%/%ACC1%/Lqm2ELQzqv.jpg" images\case-6.jpg
 
 call :get "%A%/%P%/%ACC1%/WLVtw3Lr6Y.png" images\partners\ragnvald-t-blindheim.png
 call :get "%A%/%P%/%ACC1%/7zyhKJqS61.png" images\partners\kristian-lunde.png

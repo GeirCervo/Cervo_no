@@ -15,13 +15,10 @@ get() { if curl -fsSL --retry 3 --max-time 60 -o "$2" "$1"; then echo "ok   $2";
 get "$A/f=png,w=320/$ACC1/kQmJ_9ylO9.png"                       images/logo.png
 get "$A/f=jpeg,q=82,w=1200,h=628,fit=crop/$ACC1/XOJrYcOxO4.jpg" images/og.jpg
 get "$A/$H/$ACC1/XOJrYcOxO4.jpg"  images/hero-forest.jpg
-get "$A/$H/$ACC1/Lqm2ELQzqv.jpg"  images/hero-about.jpg
-get "$A/$H/$ACC1/OEdkPaxYMXU"     images/case-1.jpg
-get "$A/$H/$ACC1/axAqqcTYoE.jpg"  images/case-2.jpg
-get "$A/$H/$ACC1/2wPX03Y9lj.jpg"  images/case-3.jpg
-get "$A/$H/$ACC1/OEdkPaxYMXU"     images/case-4.jpg
-get "$A/$H/$ACC1/mVcTLcRAknM"     images/case-5.jpg
-get "$A/$H/$ACC1/Lqm2ELQzqv.jpg"  images/case-6.jpg
+get "$A/$H/$ACC1/OEdkPaxYMXU"     images/hero-laptop.jpg
+get "$A/$H/$ACC1/axAqqcTYoE.jpg"  images/case-1.jpg
+get "$A/$H/$ACC1/2wPX03Y9lj.jpg"  images/case-2.jpg
+get "$A/$H/$ACC1/mVcTLcRAknM"     images/case-4.jpg
 get "$A/$P/$ACC1/WLVtw3Lr6Y.png"  images/partners/ragnvald-t-blindheim.png
 get "$A/$P/$ACC1/7zyhKJqS61.png"  images/partners/kristian-lunde.png
 get "$A/$P/$ACC1/WPQB68xsIO.png"  images/partners/havard-larsen.png

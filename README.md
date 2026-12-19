@@ -37,7 +37,7 @@ Fjern gamle Vev-records. **Ikke rør MX/SPF/DKIM** hvis e-posten ligger på dome
 - **Sosiale ikoner** i footeren (X, Facebook, Instagram, YouTube) lenker til `#`, akkurat som på den gamle siden. Bytt `href="#"` i `<div class="social">` i hver HTML-fil, eller fjern ikonene.
 - **Gamle URL-er** (`/caser/`, `/caser-copy4/`, `/ronny-dragnes-copy7/` osv.) har små redirect-sider til de nye adressene (`/cases/`, `/about/`, `/partners/...`).
 - **Contact-siden** har fått en liste med partnernes e-post og telefon. Det er ny funksjon; den gamle siden viste bare adresse og telefon.
-- **Case 6** mangler kjent bakgrunnsbilde i analysen; den bruker samme bilde som About-siden. Bytt `images/case-6.jpg` ved behov.
+- **Case 5 og 6** fikk ingen bakgrunnsbilder funnet i originalen, så de har en mørk gradient (ukontrollert, bytt ved behov). Bytt bakgrunnen i `cases/index.html` ved behov.
 
 ## Animasjoner
 
